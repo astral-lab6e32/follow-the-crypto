@@ -13,13 +13,15 @@ export default function LoadingPage() {
           <div className={styles.companyLogoSkeleton}>
             <Skeleton width="10rem" height="10rem" />
           </div>
-          <div className="full-width">
+          <div className={`${styles.descriptionSkeleton} full-width`}>
             <Skeleton width="70%" height="3rem" />
-            <div className="secondary">
+            <div
+              className={`${styles.descriptionSkeleton} ${styles.description}`}
+            >
               <Skeleton width="80%" />
               <Skeleton width="80%" />
             </div>
-            <div className={styles.description}>
+            <div className={styles.descriptionSkeleton}>
               <Skeleton width="100%" />
             </div>
           </div>
